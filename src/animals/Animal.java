@@ -1,13 +1,17 @@
 package animals;
 
-public abstract class Animal {
+public abstract class Animal implements AnimalMove {
 
     protected String name;
+
+    public String getName() {
+        return name;
+    }
+
     protected int age;
     protected double weight;
 
-    public Animal() {
-    }
+    public Animal() {}
 
     public Animal(String name, int age, double weight) {
         this.name = name;
@@ -21,10 +25,6 @@ public abstract class Animal {
 
     public abstract void eat();
     public abstract void getVoice();
-
-    public String getName() {
-        return name;
-    }
 
     public void setName(String name) {
         this.name = name;

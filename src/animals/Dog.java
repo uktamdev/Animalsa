@@ -1,6 +1,8 @@
 package animals;
 
-public class Dog extends Mammal {
+public class Dog extends Mammal implements AnimalBehavior {
+ {
+ }
 
     private String breed;
 
@@ -27,6 +29,12 @@ public class Dog extends Mammal {
 
     public void fetch() {
         System.out.println(name + " is fetching a ball.");
+    }
+    public void sleep() {
+        System.out.println(name + " is sleeping like a dog.");
+    }
+    public void move() {
+        System.out.println(name + " runs.");
     }
 
     public String getBreed() {

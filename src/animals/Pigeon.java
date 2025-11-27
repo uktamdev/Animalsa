@@ -1,6 +1,6 @@
 package animals;
 
-public class Pigeon extends Bird {
+public class Pigeon extends Bird implements AnimalBehavior {
 
     private String species;
 
@@ -27,6 +27,13 @@ public class Pigeon extends Bird {
 
     public void flyAround() {
         System.out.println(name + " is flying around.");
+    }
+    public void move() {
+        System.out.println(name + " flies.");
+    }
+
+    public void sleep() {
+        System.out.println(name + " is sleeping like a pigeon.");
     }
 
     public String getSpecies() {

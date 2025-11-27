@@ -9,6 +9,11 @@ public class Main {
         animals[1] = new Pigeon("Sky", 2, 0.4, "grey", "Rock Pigeon");
         animals[2] = new Blowfish("Puffy", 1, 0.3, "salt", true);
 
+        for (Animal a : animals) {
+            AnimalName.name(a.getName());
+        }
+
+        System.out.println("----------------------");
         for (int i = 0; i < animals.length; i++) {
             System.out.println(animals[i].toString());
             animals[i].eat();
@@ -27,6 +32,20 @@ public class Main {
             }
 
             System.out.println("----------------------");
+
+            AnimalBehavior[] behaviors = new AnimalBehavior[3];
+            behaviors[0] = (AnimalBehavior) animals[0];
+            behaviors[1] = (AnimalBehavior) animals[1];
+            behaviors[2] = (AnimalBehavior) animals[2];
+
+
+            System.out.println("------ SLEEP METHODS ------");
+            behaviors[0].sleep();
+            behaviors[1].sleep();
+            behaviors[2].sleep();
+
+
+
         }
     }
 }

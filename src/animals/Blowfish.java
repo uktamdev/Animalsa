@@ -1,6 +1,6 @@
 package animals;
 
-public class Blowfish extends Fish {
+public class Blowfish extends Fish implements AnimalBehavior {
 
     private boolean poisonous;
 
@@ -27,6 +27,13 @@ public class Blowfish extends Fish {
 
     public void inflate() {
         System.out.println(name + " is inflating itself.");
+    }
+    public void move() {
+        System.out.println(name + " swims.");
+    }
+
+    public void sleep() {
+        System.out.println(name + " is sleeping safely.");
     }
 
     public boolean isPoisonous() {
